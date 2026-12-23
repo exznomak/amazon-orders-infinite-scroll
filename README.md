@@ -5,8 +5,6 @@ arrives first and show only the orders you want, such as **Arriving** or **Retur
 
 It works on **amazon.com (US) in English**. It does not work on other Amazon countries or on Amazon Business.
 
-> **Beta.** The automated tests use made-up pages. This release has not been fully checked on a live Amazon account.
-
 ## Install
 
 You need Chrome 133 or newer on a computer. It does not work on phones.
